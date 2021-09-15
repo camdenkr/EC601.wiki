@@ -66,22 +66,22 @@ There are many architectures easily available as open source projects. Some of t
 
 Along with specific architectures that have been created and shared for use publicly, there have also been developments in aiding working with 3D data for deep learning applications, such as with PyTorch3D. PyTorch3D is an open source library developed by Facebook to aid in working with 3D data. It contains various data structures, operators, loss functions,  and transforms for 3D data based on PyTorch tensors. PyTorch3D was an essential framework for developing Facebook’s Mesh R-CNN as well as C3DPO, which extracts 3D models from 2D annotations.[14][15] The PyTorch3D Github is currently active, with the latest commit being 2 days ago at the time of writing this. It also has 55 contributors and is starred 5,200 times. Pytorch3D’s open source license is the BSD License. As the project had its first release of v0.1.0 Jan. 23rd 2020, it is still relatively new and has been actively developed since. The BSD license allows for redistribution and use of the code or binary with or without modification as long as the redistribution of the code contains a copy of the license, and that the user of the code may not use Facebook or other contributors to promote derived products without their explicit consent.  In other words, the license offers a lot of freedom for developers to use the framework so long as they include the original license.[16] 
 
-
-
-[1]https://towardsdatascience.com/deep-learning-on-point-clouds-implementing-pointnet-in-google-colab-1fd65cd3a263
-[2]https://cleantechnica.com/2021/07/14/video-quick-look-at-point-clouds-from-tesla-neural-network-data/
-[3]https://thegradient.pub/beyond-the-pixel-plane-sensing-and-learning-in-3d/
-[4]https://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_PIXOR_Real-Time_3D_CVPR_2018_paper.pdf
-[5]https://arxiv.org/pdf/1711.06396.pdf
-[6]https://arxiv.org/pdf/1612.00593.pdf
-[7] Fernandes, Duarte & Monteiro, João & Silva, António & Névoa, Rafael & Simões, Cláudia & Gonzalez, Dibet & Guevara, Miguel & Novais, Paulo & Melo-Pinto, Pedro. (2020). Point-Cloud based 3D Object Detection and Classification Methods for Self-Driving Applications: A Survey and Taxonomy. Information Fusion. 
-[8]https://arxiv.org/pdf/2108.06709v1.pdf
-[9]https://arxiv.org/pdf/1912.13192.pdf
-[10]https://www.tesla.com/support/autopilot
-[11]https://towardsdatascience.com/why-tesla-wont-use-lidar-57c325ae2ed5
-[12]https://www.youtube.com/watch?v=HM23sjhtk4Q
-[13]https://github.com/charlesq34/pointnet
-[14]https://analyticsindiamag.com/hands-on-guide-to-pytorch3d-a-library-for-deep-learning-with-3d-data/
-[15]https://ai.facebook.com/blog/-introducing-pytorch3d-an-open-source-library-for-3d-deep-learning/
-[16]https://github.com/facebookresearch/pytorch3d
-[17]https://apollo.auto
+#### Citations  
+  
+[1]https://towardsdatascience.com/deep-learning-on-point-clouds-implementing-pointnet-in-google-colab-1fd65cd3a263  
+[2]https://cleantechnica.com/2021/07/14/video-quick-look-at-point-clouds-from-tesla-neural-network-data/  
+[3]https://thegradient.pub/beyond-the-pixel-plane-sensing-and-learning-in-3d/  
+[4]https://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_PIXOR_Real-Time_3D_CVPR_2018_paper.pdf  
+[5]https://arxiv.org/pdf/1711.06396.pdf  
+[6]https://arxiv.org/pdf/1612.00593.pdf  
+[7] Fernandes, Duarte & Monteiro, João & Silva, António & Névoa, Rafael & Simões, Cláudia & Gonzalez, Dibet & Guevara, Miguel & Novais, Paulo & Melo-Pinto, Pedro. (2020). Point-Cloud based 3D Object Detection and Classification Methods for Self-Driving Applications: A Survey and Taxonomy. Information Fusion  
+[8]https://arxiv.org/pdf/2108.06709v1.pdf  
+[9]https://arxiv.org/pdf/1912.13192.pdf  
+[10]https://www.tesla.com/support/autopilot  
+[11]https://towardsdatascience.com/why-tesla-wont-use-lidar-57c325ae2ed5  
+[12]https://www.youtube.com/watch?v=HM23sjhtk4Q  
+[13]https://github.com/charlesq34/pointnet  
+[14]https://analyticsindiamag.com/hands-on-guide-to-pytorch3d-a-library-for-deep-learning-with-3d-data/  
+[15]https://ai.facebook.com/blog/-introducing-pytorch3d-an-open-source-library-for-3d-deep-learning/  
+[16]https://github.com/facebookresearch/pytorch3d  
+[17]https://apollo.auto  
